@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Kai6Iu/rss-podcast-books-scholar-mcp",
+  "title": "RSS/Podcast, Academic DOI, Book ISBN & OpenFDA MCP",
+  "description": "Parse RSS/Atom/Podcast XML to JSON, lookup CrossRef DOIs, Open Library ISBNs, barcodes & FDA recalls.",
+  "repository": {
+    "url": "https://github.com/Kai6Iu/rss-podcast-books-scholar-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://kai6iu.github.io/fda-barcode-nutrition-api/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Kai6Iu/Kai6Iu.github.io/main/icons/16_rss.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kai6iu-mcp-research-feeds.pages.dev/mcp"
+    }
+  ]
+}
