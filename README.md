@@ -29,3 +29,12 @@ All 20 APIs Hub: https://kai6iu.github.io/
   }
 }
 ```
+
+## Verified on Glama & MCP Inspector
+
+[![rss-podcast-books-scholar-mcp MCP connector](https://glama.ai/mcp/connectors/io.github.Kai6Iu/rss-podcast-books-scholar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Kai6Iu/rss-podcast-books-scholar-mcp)
+
+Try this server directly on [Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.Kai6Iu/rss-podcast-books-scholar-mcp) to:
+- browse all available tools and check the live quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+- **Glama Server Listing**: [View on Glama](https://glama.ai/mcp/servers/Kai6Iu/rss-podcast-books-scholar-mcp)
